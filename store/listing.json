@@ -1,0 +1,26 @@
+{
+  "name": "TaleemSquare: Math & English Practice",
+  "nameFallback": "TaleemSquare Practice",
+  "shortDescription": "Free math and English practice for kindergarten to grade 12. Hints, worked solutions, daily challenge, calculators with steps and a parent report. Works offline. No account.",
+  "description": "TaleemSquare: Math & English Practice is a free learning app for children from kindergarten to grade 12, with a private area for parents and carers.\n\nPRACTICE THAT EXPLAINS ITSELF\n- More than 70 math topics, from counting and place value to algebra, geometry and trigonometry.\n- English practice: phonics, vocabulary, grammar, spelling and 12 original reading passages with questions.\n- Every question has hints that nudge without giving the answer, and a full worked solution so children learn the method, not just the result.\n- Choose your school system: year and grade names follow the United States, United Kingdom (England), Canada and Australia, with American or British spelling.\n\nBUILD A HABIT\n- A new daily challenge every day (three math questions and two English questions) with a streak.\n- Times tables: an interactive grid and quick practice with strategy tips.\n- My progress shows stars and recent practice.\n\nTOOLS THAT SHOW THEIR WORKING\n- 16 calculators with every step explained: fractions, mixed numbers, decimals, percentages, ratios, proportions, linear and quadratic equations, area, perimeter, Pythagorean theorem, unit conversion, averages and probability.\n- A worksheet maker: choose a topic and level, then print or save a PDF with an answer key and worked solutions.\n\nSKILLS CHECK AND PARENT REPORT\n- A short skills check (about 10 to 25 minutes) for math or English reading skills.\n- Parents and carers open the For parents area (protected by a simple adult question) to see a clear report, what any gaps mean, and free next steps such as the exact topics to practice. Save the report as a PDF or print it.\n- Skills checks are short practice checks, not standardized tests, and they do not diagnose any learning difference.\n\nPRIVATE BY DESIGN\n- No accounts, no ads, no analytics and no tracking.\n- Nothing about your child leaves your device. Progress is saved only on your device, and one button clears it all.\n- Works fully offline after the first launch.\n\nOPTIONAL FOR PARENTS\nTaleemSquare, the company that makes this app, also offers live one-to-one online Math and English classes with a real teacher (not AI). In the For parents area there is a clearly labelled, optional link to book a free 45-minute assessment on taleemsquare.com. It opens in your browser only if you choose it and contains nothing about your child. There are no links like this anywhere in the child area.\n\nTaleemSquare practice tools are built from open source learning libraries and are free to use.",
+  "features": [
+    "More than 70 math topics and English practice with hints and worked solutions",
+    "12 original reading passages with comprehension questions",
+    "New daily challenge every day, with a streak",
+    "Times tables grid and practice",
+    "16 calculators that show every step",
+    "Worksheet maker with PDF and answer key",
+    "Short skills check with a parent report on the device",
+    "Kindergarten to grade 12, with US, UK, Canada and Australia year names",
+    "Works offline. No account. No ads. No tracking",
+    "Light and dark themes, keyboard friendly, made for desktop and tablet windows"
+  ],
+  "searchTerms": ["math practice", "english practice", "times tables", "kids learning", "worksheets", "daily challenge", "reading comprehension"],
+  "category": "Education",
+  "releaseNotes": "Version 1.0: first release. Math and English practice for kindergarten to grade 12 with hints and worked solutions, daily challenge, times tables, 16 step-by-step calculators, reading passages, a printable worksheet maker and a skills check with a parent report. Works offline.",
+  "copyright": "Copyright (c) 2026 TaleemSquare",
+  "privacyUrl": "https://taleemsquare.github.io/learning-app/privacy.html",
+  "supportUrl": "https://taleemsquare.com/contact",
+  "websiteUrl": "",
+  "notesForCertification": "No sign-in is needed and there is no test account. The app works fully offline after the first launch and makes no network requests except to load itself.\n\nTo test the parent area: choose For parents in the left menu (or the bottom bar on narrow windows) and answer the simple arithmetic question shown (for example 17 x 5 + 23 = 108). The Report tab is empty until a skills check has been completed: open Skills check, choose Math, short, answer or skip the questions, then return to For parents to see the report. In the Get help from a teacher tab there is an optional, clearly labelled link to taleemsquare.com that opens in the browser; it carries only campaign tags (app name and screen) and nothing about the child. There are no external links in the child area. Settings > Clear all my data removes everything the app stores.\n\nThe app is directed at children, collects no personal information, shows no ads and has no accounts, chat or user-generated content."
+}

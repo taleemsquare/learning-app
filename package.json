@@ -1,0 +1,49 @@
+{
+  "name": "taleemsquare-learning-app",
+  "private": true,
+  "version": "1.0.0",
+  "description": "TaleemSquare: Math & English Practice. An offline-first installable PWA for K-12 practice, packaged for the Microsoft Store.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "icons": "node scripts/gen-icons.mjs",
+    "shots": "node scripts/gen-screenshots.mjs",
+    "lighthouse": "node scripts/lighthouse.mjs",
+    "listing": "node scripts/gen-listing.mjs",
+    "store-art": "node scripts/gen-store-art.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@fontsource-variable/reddit-sans": "5.3.1",
+    "@taleemsquare/assessment": "0.1.0",
+    "@taleemsquare/curriculum": "0.1.0",
+    "@taleemsquare/english-tools": "0.1.0",
+    "@taleemsquare/math-engine": "0.1.0",
+    "@taleemsquare/report-generator": "0.1.0",
+    "@taleemsquare/widgets": "0.1.0",
+    "@taleemsquare/worksheet-generator": "0.1.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "26.6.12",
+    "chrome-launcher": "^1.2.3",
+    "happy-dom": "21.0.4",
+    "lighthouse": "13.8.0",
+    "sharp": "0.35.4",
+    "typescript": "7.0.2",
+    "vite": "8.4.2",
+    "vite-plugin-pwa": "2.0.0",
+    "vitest": "5.1.2",
+    "workbox-window": "7.4.1"
+  }
+}

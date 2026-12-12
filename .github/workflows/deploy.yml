@@ -1,0 +1,58 @@
+name: Test and deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      # The e2e tests use the Chrome that is installed on GitHub's ubuntu runners.
+      - run: npx playwright test
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      - run: npm run lighthouse
+        env:
+          CHROME_PATH: /usr/bin/google-chrome
+      # Rebuild for the address the site is served from. Set the repository variable PAGES_BASE to "/"
+      # once the custom domain (learn.taleemsquare.com) is set in Settings > Pages; default is the project path.
+      - name: Build for GitHub Pages
+        run: npm run build
+        env:
+          PAGES_BASE: ${{ vars.PAGES_BASE || '/learning-app/' }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: test
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

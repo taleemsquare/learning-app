@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-12T18:36:53.343Z",
+  "pages": {
+    "app": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "0.2 s",
+        "largest-contentful-paint": "0.2 s",
+        "total-blocking-time": "0 ms",
+        "cumulative-layout-shift": "0",
+        "speed-index": "0.2 s"
+      },
+      "failedAudits": []
+    },
+    "privacy": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "0.1 s",
+        "largest-contentful-paint": "0.1 s",
+        "total-blocking-time": "0 ms",
+        "cumulative-layout-shift": "0",
+        "speed-index": "0.1 s"
+      },
+      "failedAudits": []
+    },
+    "about": {
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "0.2 s",
+        "largest-contentful-paint": "0.2 s",
+        "total-blocking-time": "0 ms",
+        "cumulative-layout-shift": "0",
+        "speed-index": "0.2 s"
+      },
+      "failedAudits": []
+    }
+  },
+  "installability": {
+    "errors": [],
+    "ignored": "in-incognito (the test browser context is a private window)",
+    "manifestErrors": [],
+    "manifestUrl": "http://localhost:4173/learning-app/manifest.webmanifest"
+  }
+}
